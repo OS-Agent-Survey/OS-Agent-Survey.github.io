@@ -291,11 +291,11 @@ layout: mydefault
           </p> 
           -->
           <p>If you find our work valuable for your research or applications, we would greatly appreciate a star ⭐ and a citation using the BibTeX entry provided below.</p> 
-          <pre><code>@misc{hu2024agents,
-  title={OS Agents: A Survey on MLLM-based Agents for Computer, Phone and Browser Use},
+          <pre><code>@article{hu2025agents,
+  title={Os agents: A survey on mllm-based agents for general computing devices use},
   author={Hu, Xueyu and Xiong, Tao and Yi, Biao and Wei, Zishu and Xiao, Ruixuan and Chen, Yurun and Ye, Jiasheng and Tao, Meiling and Zhou, Xiangxin and Zhao, Ziyu and others},
-  year={2024},
-  publisher={OpenReview}
+  journal={arXiv preprint arXiv:2508.04482},
+  year={2025}
 }
 </code></pre>
         </div>
